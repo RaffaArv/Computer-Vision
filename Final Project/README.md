@@ -52,24 +52,15 @@ project-folder
 │
 ├── final-project-sift.ipynb   # Notebook implementasi utama
 ├── README.md                  # Dokumentasi proyek
-└── images/                    # Folder dataset gambar (opsional)
 ```
 
 ---
 
 Cara Menjalankan Program
 
-1. Install Dependencies
-```bash
-pip install opencv-python numpy matplotlib
-```
-
-2. Jalankan Notebook
-```bash
-jupyter notebook final-project-sift.ipynb
-```
-
----
+1. Buka kaggle notebook
+  -  Masuk ke https://www.kaggle.com
+  -  tekan create lalu import notebook 
 
 Alur Kerja Program
 1. Membaca gambar input.
@@ -112,5 +103,10 @@ Metode: SIFT
 ---
 
 Referensi
-- David G. Lowe, *Distinctive Image Features from Scale-Invariant Keypoints*
-- OpenCV Documentation: https://docs.opencv.org
+- Computer Vision Course by Oddy Virgantara Putra 
+  https://github.com/virgantara/Computer-VisionCourse/tree/master/courses/week07
+- Dataset https://www.kaggle.com/datasets/raffaarvel/test-sift
+- OpenCV Feature Matching — SIFT Algorithm (Scale 
+  Invariant Feature Transform) by durga prasad 
+  https://medium.com/analytics-vidhya/opencv-feature-matchingsift-algorithm-scale-invariant-feature-transform-16672eafb253
+
